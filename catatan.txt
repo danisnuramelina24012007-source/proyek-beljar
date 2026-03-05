@@ -1,4 +1,1 @@
-"ini baris pertama saya"
-"ini baris kedua tambahan saya" 
-"ini baris ketiga yang update dari github"
-"ini baris keempat dari fitur eksperimen" 
+"ini baris dari cabang eksperimen" 
